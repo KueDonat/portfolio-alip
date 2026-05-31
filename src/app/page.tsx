@@ -224,8 +224,7 @@ export default function Home() {
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.1, duration: 0.55 }}
                   >
-                    {/* @ts-expect-error tag polymorphism */}
-                    <Tag className="work-card" {...extraProps}>
+                    <Tag className="work-card" {...extraProps as any}>
                       <img src={p.src} alt={p.name} />
                       <div className="work-card-overlay">
                         <div className="work-card-meta">
