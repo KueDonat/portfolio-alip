@@ -284,20 +284,22 @@ export default function Home() {
                 Turning ideas into <em>digital reality</em>
               </h2>
               <p>
-                I&apos;m a Software Engineering student at{" "}
+                Hey there! I&apos;m a Software Engineering student at{" "}
                 <span style={{ color: "var(--color-gold)" }}>
                   Politeknik Astra
                 </span>{" "}
-                who finds joy at the intersection of logic and aesthetics. To
-                me, it&apos;s not just about building functional websites —
-                it&apos;s about designing intuitive UI/UX and bringing them to
-                life through clean code. I strive to turn complex problems into
-                digital experiences that feel just right.
+                who&apos;s basically obsessed with how things work and how they
+                look. Whether I&apos;m wearing my System Analyst, UI/UX
+                Designer, or Fullstack Developer hat, I love taking an idea from
+                messy brainstorms and system flows all the way to a clean
+                interface and working code. At the end of the day, I just enjoy
+                turning complex problems into digital stuff that actually feels
+                good to use.
               </p>
               <p>
-                When I&apos;m not staring at a screen, I&apos;m probably out
-                taking photos, sketching, or trying to find the best coffee in
-                town.
+                When I&apos;m not glued to my screen, you&apos;ll probably find
+                me out taking photos, sketching, or hunting down the best coffee
+                in town.
               </p>
 
               <div className="skills-grid">
