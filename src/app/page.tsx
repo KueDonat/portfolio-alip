@@ -16,7 +16,7 @@ const HeroTyped = () => {
   useEffect(() => {
     if (!el.current) return;
     const typed = new Typed(el.current, {
-      strings: ["Web Developer", "Web Designer", "UI/UX Designer"],
+      strings: ["Fullstack Developer", "System Analyst", "UI/UX Designer"],
       typeSpeed: 70,
       backSpeed: 40,
       backDelay: 2000,
@@ -94,8 +94,8 @@ export default function Home() {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.8 }}
               >
-                Building digital experiences that are fast, beautiful,
-                and made to last.
+                Building digital experiences that are fast, beautiful, and made
+                to last.
               </motion.p>
 
               <motion.button
@@ -119,8 +119,17 @@ export default function Home() {
             animate={{ opacity: 1 }}
             transition={{ delay: 1.2 }}
           >
-            {["Next.js", "React", "TypeScript", "PHP & Laravel", "Node.js", "Figma"].map((b) => (
-              <span className="brand-item" key={b}>{b}</span>
+            {[
+              "Next.js",
+              "React",
+              "TypeScript",
+              "PHP & Laravel",
+              "Node.js",
+              "Figma",
+            ].map((b) => (
+              <span className="brand-item" key={b}>
+                {b}
+              </span>
             ))}
           </motion.div>
 
@@ -135,22 +144,19 @@ export default function Home() {
                 {
                   num: "01",
                   title: "Web Design",
-                  desc:
-                    "Crafting beautiful, user-centric interfaces that merge aesthetics with function. Every pixel is intentional and every interaction is purposeful.",
+                  desc: "Crafting beautiful, user-centric interfaces that merge aesthetics with function. Every pixel is intentional and every interaction is purposeful.",
                   label: "About Web Design",
                 },
                 {
                   num: "02",
                   title: "Development",
-                  desc:
-                    "Clean, scalable code using modern frameworks. From landing pages to complex full-stack applications, built for performance and maintainability.",
+                  desc: "Clean, scalable code using modern frameworks. From landing pages to complex full-stack applications, built for performance and maintainability.",
                   label: "About Development",
                 },
                 {
                   num: "03",
                   title: "UI/UX & Figma",
-                  desc:
-                    "Designing and prototyping intuitive digital experiences in Figma before a single line of code is written. User flows, wireframes, high-fi mockups.",
+                  desc: "Designing and prototyping intuitive digital experiences in Figma before a single line of code is written. User flows, wireframes, high-fi mockups.",
                   label: "About UI/UX",
                 },
               ].map((s, i) => (
@@ -178,7 +184,11 @@ export default function Home() {
           {/* ══════════════════════════════════════════
               SELECTED WORK
           ══════════════════════════════════════════ */}
-          <section id="work" className="section-lp" style={{ paddingTop: "4rem" }}>
+          <section
+            id="work"
+            className="section-lp"
+            style={{ paddingTop: "4rem" }}
+          >
             <div className="work-header">
               <div>
                 <div className="section-tag">Portfolio</div>
@@ -214,7 +224,11 @@ export default function Home() {
               ].map((p, i) => {
                 const Tag = p.href ? "a" : "div";
                 const extraProps = p.href
-                  ? { href: p.href, target: "_blank", rel: "noopener noreferrer" }
+                  ? {
+                      href: p.href,
+                      target: "_blank",
+                      rel: "noopener noreferrer",
+                    }
                   : {};
                 return (
                   <motion.div
@@ -224,7 +238,7 @@ export default function Home() {
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.1, duration: 0.55 }}
                   >
-                    <Tag className="work-card" {...extraProps as any}>
+                    <Tag className="work-card" {...(extraProps as any)}>
                       <img src={p.src} alt={p.name} />
                       <div className="work-card-overlay">
                         <div className="work-card-meta">
@@ -267,21 +281,23 @@ export default function Home() {
             >
               <div className="section-tag">About Me</div>
               <h2>
-                Turning ideas into{" "}
-                <em>digital reality</em>
+                Turning ideas into <em>digital reality</em>
               </h2>
               <p>
                 I&apos;m a Software Engineering student at{" "}
-                <span style={{ color: "var(--color-gold)" }}>Politeknik Astra</span>{" "}
-                who finds joy at the intersection of logic and aesthetics. To me,
-                it&apos;s not just about building functional websites — it&apos;s
-                about designing intuitive UI/UX and bringing them to life through
-                clean code. I strive to turn complex problems into digital
-                experiences that feel just right.
+                <span style={{ color: "var(--color-gold)" }}>
+                  Politeknik Astra
+                </span>{" "}
+                who finds joy at the intersection of logic and aesthetics. To
+                me, it&apos;s not just about building functional websites —
+                it&apos;s about designing intuitive UI/UX and bringing them to
+                life through clean code. I strive to turn complex problems into
+                digital experiences that feel just right.
               </p>
               <p>
-                When I&apos;m not staring at a screen, I&apos;m probably out taking
-                photos, sketching, or trying to find the best coffee in town.
+                When I&apos;m not staring at a screen, I&apos;m probably out
+                taking photos, sketching, or trying to find the best coffee in
+                town.
               </p>
 
               <div className="skills-grid">
@@ -296,7 +312,9 @@ export default function Home() {
                   "Golang",
                   "Figma",
                 ].map((sk) => (
-                  <div key={sk} className="skill-item">{sk}</div>
+                  <div key={sk} className="skill-item">
+                    {sk}
+                  </div>
                 ))}
               </div>
             </motion.div>
@@ -365,7 +383,9 @@ export default function Home() {
 
           {/* Footer */}
           <footer className="dark-footer">
-            <span className="footer-text">© 2025 Alip — All rights reserved.</span>
+            <span className="footer-text">
+              © 2025 Alip — All rights reserved.
+            </span>
             <span className="footer-text">Built with Next.js &amp; ❤️</span>
           </footer>
         </motion.div>
